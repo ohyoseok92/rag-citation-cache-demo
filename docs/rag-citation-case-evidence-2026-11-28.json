@@ -1,0 +1,68 @@
+{
+  "execution_utc": "2026-11-28T13:03:57+00:00",
+  "execution": "FastAPI TestClient with existing FakeClockCache; no live Dragonfly or LLM",
+  "source_commit": "5a587561f5b79b70a10d4f0227edd902eaa1738b",
+  "question": "When do harbor permits expire?",
+  "source_before": "Harbor permits expire after 30 days.",
+  "source_after": "Harbor permits expire after 45 days.",
+  "before": {
+    "answer": "The source says: Harbor permits expire after 30 days.",
+    "citation": {
+      "document_id": "harbor-policy",
+      "excerpt": "Harbor permits expire after 30 days."
+    },
+    "cache_hit": false,
+    "source_version": "ca26ec3dde0fc22bb61796cfb4657b7d762236f3d700d0cd987a9a4a10a4aad4",
+    "citation_valid": true
+  },
+  "warm": {
+    "answer": "The source says: Harbor permits expire after 30 days.",
+    "citation": {
+      "document_id": "harbor-policy",
+      "excerpt": "Harbor permits expire after 30 days."
+    },
+    "cache_hit": true,
+    "source_version": "ca26ec3dde0fc22bb61796cfb4657b7d762236f3d700d0cd987a9a4a10a4aad4",
+    "citation_valid": true
+  },
+  "document_update": {
+    "document_id": "harbor-policy",
+    "version": "40e6a82704d8d3dd193c5197ac80968276c4cd4d90f7b31dae3a927ae1beb2bb"
+  },
+  "stale_after_edit": {
+    "answer": "The source says: Harbor permits expire after 30 days.",
+    "citation": {
+      "document_id": "harbor-policy",
+      "excerpt": "Harbor permits expire after 30 days."
+    },
+    "cache_hit": true,
+    "source_version": "40e6a82704d8d3dd193c5197ac80968276c4cd4d90f7b31dae3a927ae1beb2bb",
+    "citation_valid": false
+  },
+  "versioned_after_edit": {
+    "answer": "The source says: Harbor permits expire after 45 days.",
+    "citation": {
+      "document_id": "harbor-policy",
+      "excerpt": "Harbor permits expire after 45 days."
+    },
+    "cache_hit": false,
+    "source_version": "40e6a82704d8d3dd193c5197ac80968276c4cd4d90f7b31dae3a927ae1beb2bb",
+    "citation_valid": true
+  },
+  "versioned_repeat": {
+    "answer": "The source says: Harbor permits expire after 45 days.",
+    "citation": {
+      "document_id": "harbor-policy",
+      "excerpt": "Harbor permits expire after 45 days."
+    },
+    "cache_hit": true,
+    "source_version": "40e6a82704d8d3dd193c5197ac80968276c4cd4d90f7b31dae3a927ae1beb2bb",
+    "citation_valid": true
+  },
+  "checks": {
+    "old_answer_cached_before_edit": true,
+    "naive_cache_stale_after_edit": true,
+    "versioned_cache_fresh_after_edit": true,
+    "new_version_cache_reused": true
+  }
+}

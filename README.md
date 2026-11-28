@@ -73,4 +73,6 @@ For a separate open-source example, see my [independent reproduction of LlamaInd
 
 한국어로 결과물 형식을 먼저 확인하려면 [합성 사례 진단 보고서](docs/sample-diagnosis-report.ko.md)를 읽어 주세요. 자체 제작 예시이며 실제 고객 납품 실적은 아닙니다.
 
+실패 입력과 30일→45일 비교, 첫 문의 자료와 납품 범위를 한 장으로 보려면 [합성 사례 요약 PDF](docs/rag-citation-case-sheet.ko.pdf)를 읽어 주세요. [실제 실행 기록 JSON](docs/rag-citation-case-evidence-2026-11-28.json)도 함께 올렸습니다. 이 사례는 로컬 가짜 캐시로 재현했으며 고객 작업 결과가 아닙니다.
+
 국내에서 같은 오류 한 건의 진단이 필요하면 [크몽 RAG 진단(199,000원)](https://kmong.com/gig/864247)에 비식별 예시를 보내 범위를 먼저 확인해 주세요. 코드 수정은 별도 견적입니다.
